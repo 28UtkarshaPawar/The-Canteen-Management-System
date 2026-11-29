@@ -71,8 +71,9 @@ Open your browser and visit:
 http://127.0.0.1:8000/
 
 ## 📸 Screenshots
-
-Screenshots of the application's interface and functionalities will be added here.
+Admin Dashboard.jpeg
+Food Menu.jpeg
+![Home Page](Home Page.jpeg)
 
 ## 🔮 Future Enhancements
 - Improved order tracking
